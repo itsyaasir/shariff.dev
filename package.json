@@ -42,7 +42,7 @@
 		"@astrojs/check": "^0.9.10",
 		"@biomejs/biome": "^2.5.15",
 		"@iconify-json/mdi": "^1.2.3",
-		"@pagefind/default-ui": "^1.5.2",
+		"@pagefind/default-ui": "^1.6.0",
 		"@resvg/resvg-js": "^2.6.2",
 		"@tailwindcss/typography": "^0.5.20",
 		"@tailwindcss/vite": "^4.3.3",
